@@ -1,0 +1,100 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: #172554;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 6%;
+  background: #172554;
+}
+.navbar a{
+  color: white;
+  text-decoration: none;
+
+}
+.logo{
+  font-size: 24px;
+  font-weight: bold;
+}
+.nav-links{
+  display: flex;
+  gap: 24px;
+}
+.menu-btn{
+  display: none;
+
+}
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: #dbeafe;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.featured {
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 250px;
+}
+
+.footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+        padding: 8px 15px;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}

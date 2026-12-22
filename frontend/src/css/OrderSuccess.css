@@ -1,0 +1,42 @@
+.order-success {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+}
+
+.order-success h1 {
+    color: #16a34a;
+    font-size: 28px;
+}
+
+.success-details {
+    background: #f1f5f9;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.success-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.success-buttons a {
+    text-decoration: none;
+    background: #16a34a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.success-buttons a:hover {
+    background: #15803d;
+}

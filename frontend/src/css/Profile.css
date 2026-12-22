@@ -1,0 +1,124 @@
+.profile-page {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.profile-page h1 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+.profile-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h2 {
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.profile-card p {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+/* EDIT PROFILE BUTTON */
+
+.edit-profile-btn {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.edit-profile-btn:hover {
+    background: #1d4ed8;
+}
+
+/* PROFILE FORM */
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.profile-form h2 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.profile-form label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.profile-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.profile-form input:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+/* BUTTONS */
+
+.profile-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.save-profile-btn {
+    background: #16a34a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.save-profile-btn:hover {
+    background: #15803d;
+}
+
+.cancel-profile-btn {
+    background: #64748b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel-profile-btn:hover {
+    background: #475569;
+}
+
+.profile-page button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

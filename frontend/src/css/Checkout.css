@@ -1,0 +1,32 @@
+.checkout-page {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.order-summary {
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+.checkout-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.checkout-btn {
+    background: #16a34a;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.checkout-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

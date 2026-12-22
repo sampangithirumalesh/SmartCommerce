@@ -1,0 +1,55 @@
+.admin-categories {
+    width: 100%;
+    color: #1e293b;
+}
+
+.admin-categories h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.add-button-btn{
+    margin: 5px;
+    background-color: #dc2626;
+}
+
+.admin-categories button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.admin-categories .btn11{
+    background-color: #dc2626;
+}
+
+.admin-categories button:hover {
+    opacity: 0.85;
+}
+
+.admin-categories button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.admin-categories .add-category-btn {
+    background-color: #2563eb;
+}
+
+.admin-categories .edit-category-btn {
+    background-color: #2563eb;
+    margin: 4px;
+}
+
+.admin-categories .deactivate-category-btn {
+    background-color: #dc2626;
+    margin: 4px;
+}
+
+.admin-categories .activate-category-btn {
+    background-color: #16a34a;
+    margin: 4px;
+}

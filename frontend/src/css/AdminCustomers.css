@@ -1,0 +1,145 @@
+/* Customer Management Page */
+
+.admin-customers {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-customers h1 {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.admin-customers p {
+    color: #475569;
+}
+
+
+/* Search Input */
+
+.customer-search {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+
+/* Customer Table */
+
+.admin-customer-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+}
+
+.admin-customer-table th {
+    background-color: #1e293b;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.admin-customer-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-customer-table tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* Customer Status */
+
+.customer-active {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.customer-inactive {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+
+/* Common Button Design */
+
+.admin-customers button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.admin-customers button:hover {
+    opacity: 0.85;
+}
+
+.admin-customers button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* Button Colors */
+
+.view-customer-btn {
+    background-color: #2563eb;
+}
+
+.activate-customer-btn {
+    background-color: #16a34a;
+}
+
+.deactivate-customer-btn {
+    background-color: #dc2626;
+}
+
+.close-customer-btn {
+    background-color: #475569;
+}
+
+
+/* Customer Details Card */
+
+.customer-detail-card {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.customer-detail-card h2 {
+    color: #1e293b;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 12px;
+}
+
+.customer-detail-card p {
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .admin-customer-table {
+        min-width: 750px;
+    }
+
+    .customer-detail-card {
+        padding: 15px;
+    }
+
+}

@@ -1,0 +1,64 @@
+.product{
+    display: flex;
+    box-sizing: border-box;
+}
+
+.product-details{
+    width: 50%;
+    height: 80vh;
+    align-items: center;
+
+    
+    
+}
+.product-details img{
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.product-text{
+    color: rgb(32, 32, 33);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.product-text p{
+    margin-top: 5vh;
+
+    color: red;
+
+}
+.product-buttons{
+    margin-top: 5vh;
+    display: flex;
+    gap: 5vw;
+}
+.counnter{
+    display: flex;
+    gap: 4vw;
+}
+.counnter button{
+    height: 4vh;
+    width: 4vw;
+
+}
+.buttons button{
+    height: 5vh;
+    width: 15vw;
+    border: none;
+    background-color: blue;
+    border-radius: 5px;
+
+
+}
+
+.category-select {
+    padding: 12px 20px;
+    min-width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
